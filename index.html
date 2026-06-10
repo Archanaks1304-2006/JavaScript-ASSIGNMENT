@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Form</title>
+    <script src="script.js"></script>
+</head>
+<body>
+
+<form onsubmit="return validateForm()">
+   <p> <label>Username:</label></p>
+    <p><input type="text" id="username" maxlength="50">
+
+    <p><label>Password:</label></p>
+    <p><input type="password" id="password" maxlength="50"></p>
+
+    <input type="checkbox" id="remember">
+    <label for="remember">Remember Credentials</label>
+
+    <p><a href="passwordrecovery.aspx">Forgot Password?</a></p>
+
+    <input type="submit" value="Login">
+</form>
+
+</body>
+</html>
