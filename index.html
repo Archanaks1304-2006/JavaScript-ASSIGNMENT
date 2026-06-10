@@ -1,24 +1,149 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Login Form</title>
+    <title>Student Registration Form</title>
     <script src="script.js"></script>
 </head>
 <body>
 
 <form onsubmit="return validateForm()">
-   <p> <label>Username:</label></p>
-    <p><input type="text" id="username" maxlength="50">
 
-    <p><label>Password:</label></p>
-    <p><input type="password" id="password" maxlength="50"></p>
+    <h2>Student Registration Form</h2>
 
-    <input type="checkbox" id="remember">
-    <label for="remember">Remember Credentials</label>
+    <p>First Name:</p>
+    <p><input type="text" id="fname" maxlength="50"></p>
 
-    <p><a href="passwordrecovery.aspx">Forgot Password?</a></p>
+    <p>Last Name:</p>
+    <p><input type="text" id="lname" maxlength="50"></p>
 
-    <input type="submit" value="Login">
+   <p> Date of Birth:</p>
+    <select id="day">
+        <option value="">Date</option>
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+        <option>4</option>
+        <option>5</option>
+        <option>6</option>
+        <option>7</option>
+        <option>8</option>
+        <option>9</option>
+        <option>10</option>
+        <option>11</option>
+        <option>12</option>
+        <option>13</option>
+        <option>14</option>
+        <option>15</option>
+        <option>16</option>
+        <option>17</option>
+        <option>18</option>
+        <option>19</option>
+        <option>20</option>
+        <option>21</option>
+        <option>22</option>
+        <option>23</option>
+        <option>24</option>
+        <option>25</option>
+        <option>26</option>
+        <option>27</option>
+        <option>28</option>
+        <option>29</option>
+        <option>30</option>
+        <option>31</option>
+        <option>32</option>
+
+
+    </select>
+
+    <select id="month">
+        <option value="">Month</option>
+        <option>January</option>
+        <option>February</option>
+        <option>March</option>
+        <option>April</option>
+        <option>May</option>
+        <option>June</option>
+        <option>July</option>
+        <option> August</option>
+        <option>September</option>
+        <option>October</option>
+        <option>November</option>
+        <option>December</option>
+    </select>
+
+   <select id="year">
+        <option value="">Year</option>
+        <option>2000</option>
+        <option>2001</option>
+        <option>2002</option>
+        <option>2003</option>
+        <option>2004</option>
+        <option>2005</option>
+        <option>2006</option>
+        <option>2007</option>
+        <option>2008</option>
+        
+        
+    </select>
+    
+
+   <p> Name of Father:</p>
+    <p><input type="text" id="father" maxlength="50"></p>
+
+    <p>Name of Mother:</p>
+    <input type="text" id="mother" maxlength="50"></p>
+
+    <p>Gender:</p>
+    <p><input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <input type="radio" name="gender" value="Other"> Other
+    </p>
+
+    <p>Nationality:</p>
+    <p><select id="nationality">
+        <option value="">Select Nationality</option>
+        <option>USA</option>
+        <option>UK</option>
+        <option>Australia</option>
+        <option>China</option>
+        <option>India</option>
+        <option>Japan</option>
+        <option>France</option>
+        <option>Germany</option>
+        <option>Brazil</option>
+    </select>
+    </p>
+
+    <p>Course:</p>
+    <p><select id="course">
+        <option value="">Select Course</option>
+        <option>B.Tech</option>
+        <option>M.Tech</option>
+        <option>MCA</option>
+        <option>M.Phil</option>
+        <option>Ph. D</option>
+    </select>
+    </p>
+
+   <p> Specialization:</p>
+    <p><select id="specialization">
+        <option value="">Select Specialization</option>
+        <option>ECE</option>
+        <option>CSE</option>
+        <option>ME</option>
+        <option>PE</option>
+        <option>CE</option>
+        <option>AE</option>
+        <option>CHE</option>
+    </select>
+    </p>
+
+    <p>Notes:</p>
+    <p><textarea id="notes" cols="50" rows="5"></textarea>
+    </p>
+
+    <input type="submit" value="Submit">
+
 </form>
 
 </body>
