@@ -1,19 +1,24 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Character Counter</title>
+    <title>Word Count</title>
     <script src="script.js"></script>
 </head>
 <body>
 
-    <h2>Character Counter</h2>
+    <h2>Word Occurrence Counter</h2>
 
-    <textarea id="message"
-              rows="5"
-              cols="50"
-              oninput="countCharacters()"></textarea>
+    <p>Enter Text:</p>
+    <textarea id="textArea" rows="10" cols="60"></textarea>
 
-    <p id="count">Character Count: 0</p>
+    <p>Enter Word:</p>
+    <input type="text" id="searchWord">
+
+    <button type="button" onclick="countWord()">
+        Calculate
+    </button>
+
+    <p id="result"></p>
 
 </body>
 </html>
